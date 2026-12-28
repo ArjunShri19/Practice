@@ -4,7 +4,7 @@ module Decoder_2to4_tb(
                         input [3:0] y,
                         output reg e,
                         output reg [1:0] a);
-    reg i;
+    reg [3:0] i;
     Decoder_2to4 d1(a,e,y);
     
     initial
